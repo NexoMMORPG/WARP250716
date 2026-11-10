@@ -139,7 +139,7 @@ ResizePlayerBar = function(_)
 
 	$$(_, 2.1, `Get the new dimensions from user`)
 	const result = Exe.GetUserInput('$pcHPBarSize', D_VecI8, "Player HP Bar Dimensions", "Enter the new HP bar size for Player (in pixels)", [60, 9], {
-		min: 1,
+		min: 0,
 		name0: "Bar Width",
 		name1: "Bar Height",
 		saveDefault: true
