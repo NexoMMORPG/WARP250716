@@ -1,9 +1,9 @@
 from: "C:/Users/Seyren/Documents/GitHub/WARP250716/profiles/2025-07-16_Ragexe_175220998_clientinfo.exe"
 to: "C:/Users/Seyren/Documents/RoZRO/NexoMMORPG.exe"
 inputs:
-    $customDLL:
+    $inpIconFile:
         data: ''
-        display: "Inputs/DLLSpec.yml"
+        display: "C:\\Users\\Seyren\\Documents\\GitHub\\WARP250716\\profiles\\Sample.ico"
         type: 10
     
     $newRcmdQInfoList:
@@ -11,45 +11,159 @@ inputs:
         display: "SystemEN/RecommendedQuests"
         type: 10
     
-    $GoldPCMaxPoints:
-        data: '0f270000'
-        display: 9999
+    $viewIDLimit:
+        data: '007d0000'
+        display: 32000
         type: 2
     
-    $auraSpec:
+    $customDLL:
         data: ''
-        display: "Inputs/AuraSpec.yml"
+        display: "Inputs/DLLSpec.yml"
         type: 10
     
-    $RestoreSonicBlowMotion:
+    $customWindowTitle:
+        data: '4e65786f4d4d4f525047207c204177616b656e203230323700'
+        display: "NexoMMORPG | Awaken 2027"
+        type: 10
+    
+    $partyBarColors:
+        data: '5069636b206d79206f776e00'
+        display: "Pick my own"
+        type: 10
+    
+    $InvWinMaxW:
+        data: 'a4010000'
+        display: 420
+        type: 2
+    
+    $newspopup:
+        data: '53797374656d454e2f73706f7075702e6c756200'
+        display: "SystemEN/spopup.lub"
+        type: 10
+    
+    $copyDruidLua:
         data: ''
         display: "true"
         type: 10
     
-    $newTownInfo:
-        data: '53797374656d454e2f546f776e696e666f2e6c756200'
-        display: "SystemEN/Towninfo.lub"
+    $npcBoxLength:
+        data: '00100000'
+        display: 4096
+        type: 2
+    
+    $skillTreeRepaintFloor:
+        data: '4f6666202d2063686561706573742c207072657669657720667265657a6573207768696c652069646c6500'
+        display: "Off - cheapest, preview freezes while idle"
         type: 10
     
-    $newMapInfo:
-        data: '53797374656d454e2f6d6170496e666f2e6c756200'
-        display: "SystemEN/mapInfo.lub"
-        type: 10
-    
-    $inpIconFile:
-        data: ''
-        display: "C:\\Users\\Seyren\\Documents\\GitHub\\WARP250716\\profiles\\Sample.ico"
-        type: 10
-    
-    $ssQuality:
-        data: '64'
-        display: 100
+    $pmBoxLen:
+        data: 'ea000000'
+        display: 234
         type: 2
     
     $newAchieveList:
         data: '53797374656d454e2f616368696576656d656e74732e6c756200'
         display: "SystemEN/achievements.lub"
         type: 10
+    
+    $partySPNumber:
+        data: '426172206f6e6c792c206e6f206e756d62657200'
+        display: "Bar only, no number"
+        type: 10
+    
+    $secondHairLimit:
+        data: '17'
+        display: 23
+        type: 2
+    
+    $translationFile:
+        data: ''
+        display: "Inputs/Translations_EN.yml"
+        type: 10
+    
+    $qol2026Changes:
+        data: ''
+        display: 
+            - type: 10
+              value: "Equipment Preview V2"
+            - type: 10
+              value: "Garment layer order"
+            - type: 10
+              value: "Render Scaling"
+    
+    $ssQuality:
+        data: '64'
+        display: 100
+        type: 2
+    
+    $newMapInfo:
+        data: '53797374656d454e2f6d6170496e666f2e6c756200'
+        display: "SystemEN/mapInfo.lub"
+        type: 10
+    
+    $walkDelay:
+        data: '0000'
+        display: 0
+        type: 2
+    
+    $copyPartyMiniBg:
+        data: ''
+        display: "true"
+        type: 10
+    
+    $customCodePage:
+        data: 'e9fd0000'
+        display: 65001
+        type: 2
+    
+    $newItemInfo:
+        data: '53797374656d454e2f6974656d696e666f2e6c756100'
+        display: "SystemEN/iteminfo.lua"
+        type: 10
+    
+    $chatRoomBoxLen:
+        data: 'ea000000'
+        display: 234
+        type: 2
+    
+    $secondJob:
+        data: 'a10f0000'
+        display: 4001
+        type: 2
+    
+    $newShownButtons:
+        data: ''
+        display: 
+            - type: 10
+              value: "Battleground"
+    
+    $newOngQInfoList:
+        data: '53797374656d454e2f4f6e676f696e6751756573747300'
+        display: "SystemEN/OngoingQuests"
+        type: 10
+    
+    $InvWinMaxH:
+        data: 'f0000000'
+        display: 240
+        type: 2
+    
+    $pcHPBarSize:
+        data: ''
+        display: 
+            - type: 2
+              value: 0
+            - type: 2
+              value: 0
+    
+    $expTxtColor:
+        data: '0000ff00'
+        display: 16711680
+        type: 3
+    
+    $GoldPCMaxPoints:
+        data: '0f270000'
+        display: 9999
+        type: 2
     
     $newHiddenButtons:
         data: ''
@@ -67,14 +181,24 @@ inputs:
             - type: 10
               value: "Achievement"
     
-    $partyMiniBgDir:
+    $chatBoxLen:
+        data: 'ea000000'
+        display: 234
+        type: 2
+    
+    $auraSpec:
         data: ''
-        display: "C:/Users/Seyren/Documents/RoZRO"
+        display: "Inputs/AuraSpec.yml"
         type: 10
     
-    $partyBarColors:
-        data: '5069636b206d79206f776e00'
-        display: "Pick my own"
+    $newTipBox:
+        data: '53797374656d454e2f746970626f782e6c756200'
+        display: "SystemEN/tipbox.lub"
+        type: 10
+    
+    $druidLuaDir:
+        data: ''
+        display: "C:/Users/Seyren/Documents/RoZRO"
         type: 10
     
     $maxHairStyle:
@@ -82,128 +206,24 @@ inputs:
         display: 308
         type: 2
     
-    $translationFile:
-        data: ''
-        display: "Inputs/Translations_EN.yml"
-        type: 10
-    
-    $RestoreArrowVulcanMotion:
-        data: ''
-        display: "true"
-        type: 10
-    
-    $chatRoomBoxLen:
-        data: 'ea000000'
-        display: 234
-        type: 2
-    
-    $skillTreeRepaintFloor:
-        data: '4f6666202d2063686561706573742c207072657669657720667265657a6573207768696c652069646c6500'
-        display: "Off - cheapest, preview freezes while idle"
-        type: 10
-    
-    $newItemInfo:
-        data: '53797374656d454e2f6974656d696e666f2e6c756100'
-        display: "SystemEN/iteminfo.lua"
-        type: 10
-    
-    $pcHPBarSize:
-        data: ''
-        display: 
-            - type: 2
-              value: 0
-            - type: 2
-              value: 0
-    
-    $InvWinMaxW:
-        data: 'a4010000'
-        display: 420
-        type: 2
-    
-    $newShownButtons:
-        data: ''
-        display: 
-            - type: 10
-              value: "Battleground"
-    
-    $dataINI:
-        data: '444154412e494e4900'
-        display: "DATA.INI"
-        type: 10
-    
-    $copyDruidLua:
-        data: ''
-        display: "true"
-        type: 10
-    
-    $InvWinMaxH:
-        data: 'f0000000'
-        display: 240
-        type: 2
-    
-    $viewIDLimit:
-        data: '007d0000'
-        display: 32000
-        type: 2
-    
-    $newTipBox:
-        data: '53797374656d454e2f746970626f782e6c756200'
-        display: "SystemEN/tipbox.lub"
-        type: 10
-    
-    $partySPNumber:
-        data: '426172206f6e6c792c206e6f206e756d62657200'
-        display: "Bar only, no number"
-        type: 10
-    
-    $secondHairLimit:
-        data: '17'
-        display: 23
-        type: 2
-    
-    $newOngQInfoList:
-        data: '53797374656d454e2f4f6e676f696e6751756573747300'
-        display: "SystemEN/OngoingQuests"
-        type: 10
-    
-    $chatBoxLen:
-        data: 'ea000000'
-        display: 234
-        type: 2
-    
-    $qol2026Changes:
-        data: ''
-        display: 
-            - type: 10
-              value: "Equipment Preview V2"
-            - type: 10
-              value: "Garment layer order"
-            - type: 10
-              value: "Render Scaling"
-    
     $newHairStyleLimit:
         data: '1700'
         display: 23
         type: 2
     
-    $pmBoxLen:
-        data: 'ea000000'
-        display: 234
-        type: 2
+    $RestoreSonicBlowMotion:
+        data: ''
+        display: "true"
+        type: 10
     
-    $druidLuaDir:
+    $partyMiniBgDir:
         data: ''
         display: "C:/Users/Seyren/Documents/RoZRO"
         type: 10
     
-    $customCodePage:
-        data: 'e9fd0000'
-        display: 65001
-        type: 2
-    
-    $copyPartyMiniBg:
-        data: ''
-        display: "true"
+    $dataINI:
+        data: '444154412e494e4900'
+        display: "DATA.INI"
         type: 10
     
     $newQuestQuali:
@@ -211,35 +231,15 @@ inputs:
         display: "SystemEN/QuestClassificationInfo.lub"
         type: 10
     
-    $newspopup:
-        data: '53797374656d454e2f73706f7075702e6c756200'
-        display: "SystemEN/spopup.lub"
+    $newTownInfo:
+        data: '53797374656d454e2f546f776e696e666f2e6c756200'
+        display: "SystemEN/Towninfo.lub"
         type: 10
     
-    $expTxtColor:
-        data: '0000ff00'
-        display: 16711680
-        type: 3
-    
-    $walkDelay:
-        data: '0000'
-        display: 0
-        type: 2
-    
-    $customWindowTitle:
-        data: '4e65786f4d4d4f525047207c204177616b656e203230323700'
-        display: "NexoMMORPG | Awaken 2027"
+    $RestoreArrowVulcanMotion:
+        data: ''
+        display: "true"
         type: 10
-    
-    $npcBoxLength:
-        data: '00100000'
-        display: 4096
-        type: 2
-    
-    $secondJob:
-        data: '00000000'
-        display: 0
-        type: 2
     
 patches:
     - NoGMSprite
@@ -248,7 +248,6 @@ patches:
     - RestoreModelCulling
     - AllowGuildInClan
     - Allow65kHairs
-    - CustomWalkDelay
     - ResizePlayerBar
     - RestoreSongsEffect
     - EnableWho
@@ -307,6 +306,7 @@ patches:
     - NoHourly
     - BiggerInventoryWindow
     - NoHelpMsg
+    - EnableNpcDialogueScrolling
     - MoveUpItemCount
     - RelativeDelay4CharDel
     - RestoreChatFocus
